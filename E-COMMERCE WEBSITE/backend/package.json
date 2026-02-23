@@ -1,0 +1,31 @@
+{
+  "name": "e-commerce.java",
+  "version": "1.0.0",
+  "description": "A full-stack food delivery application with real-time order tracking, built with Node.js, Express, React, and Socket.io.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "deploy": "vercel --prod",
+    "heroku": "git subtree push --prefix server heroku main",
+    "logs": "tail -f logs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.2",
+    "nodemailer": "^7.0.12",
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.8.3",
+    "stripe": "^20.3.0",
+    "winston": "^3.19.0"
+  }
+}

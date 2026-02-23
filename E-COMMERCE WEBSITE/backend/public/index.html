@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VK Food Hub - Backend API</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        .api-info {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .endpoint {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-family: monospace;
+        }
+        .status {
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-align: center;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍔 VK Food Hub Backend API</h1>
+        
+        <div class="status">
+            ✅ Server is Running
+        </div>
+
+        <div class="api-info">
+            <h2>📡 API Endpoints</h2>
+            <div class="endpoint">GET /api/health - Health Check</div>
+            <div class="endpoint">POST /api/auth/register - User Registration</div>
+            <div class="endpoint">POST /api/auth/login - User Login</div>
+            <div class="endpoint">GET /api/restaurants - Get Restaurants</div>
+            <div class="endpoint">GET /api/food-items - Get Food Items</div>
+            <div class="endpoint">POST /api/orders - Create Order</div>
+            <div class="endpoint">POST /api/payment - Process Payment</div>
+            <div class="endpoint">GET /api/admin - Admin Dashboard</div>
+        </div>
+
+        <div class="api-info">
+            <h2>🔧 Features</h2>
+            <ul>
+                <li>✅ JWT Authentication</li>
+                <li>✅ MongoDB Database</li>
+                <li>✅ Real-time Socket.io Notifications</li>
+                <li>✅ Stripe Payment Integration</li>
+                <li>✅ Order Management</li>
+                <li>✅ Admin Analytics</li>
+            </ul>
+        </div>
+
+        <div class="api-info">
+            <h2>🌐 Access URLs</h2>
+            <div class="endpoint">Frontend: http://localhost:3000</div>
+            <div class="endpoint">Backend API: http://localhost:3001/api</div>
+            <div class="endpoint">Health Check: http://localhost:3001/api/health</div>
+        </div>
+    </div>
+</body>
+</html>
